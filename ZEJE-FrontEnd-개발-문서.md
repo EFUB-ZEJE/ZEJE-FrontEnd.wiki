@@ -34,7 +34,7 @@
 <br/>
 <br/>
 
-## 1️⃣ assets
+## 01. assets
 **`icons`에는 `svg`파일만 저장할 것**  
 > `index.js` 파일에 아이콘 포함 예시
 > ```
@@ -47,7 +47,7 @@
 <br/>
 <br/>
 
-## 2️⃣ components
+## 02. components
 특정 탭 바에서만 쓰이는 컴포넌트는 각 폴더에 모아둔다.  
 > Home, MyList, Around, Remember...
 
@@ -59,13 +59,13 @@
 <br/>
 <br/>
 
-## 3️⃣ navigation
+## 03. navigation
 > [현재 내비게이션 구조](#-내비게이션-구조)
 
 <br/>
 <br/>
 
-## 4️⃣ screens
+## 04. screens
 특정 탭 바에 해당하는 하위 스크린은 각 폴더에 모아둔다.  
 > Home, MyList, Around, Remember...
 
@@ -74,13 +74,22 @@
 <br/>
 <br/>
 
-## 5️⃣ styles
+## 05. styles
 `font.js`
 `layout.js`
 `theme.js`
 
+<br/>
+<br/>
 
 # ⛓ 내비게이션 구조
 ㅇㅇㅇ
+
+<br/>
+<br/>
+
 # 💫 common 컴포넌트 사용법
 ㅇㅇㅇ
+
+<br/>
+<br/>
